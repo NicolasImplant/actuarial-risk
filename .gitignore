@@ -1,0 +1,25 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+*.Rproj
+.Ruserdata
+*.Rout
+
+# Secrets — never commit credentials or tokens
+.env
+secrets.R
+*.secret
+
+# Databricks local artifacts
+.databricks/
+/dbfs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+tests/testthat/_snaps/
+tests/testthat/fixtures/temp/
